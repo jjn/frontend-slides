@@ -12,8 +12,8 @@ Reference architecture for generating slide presentations. Every presentation fo
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Presentation Title</title>
 
-    <!-- Fonts: use Fontshare or Google Fonts — never system fonts -->
-    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=...">
+    <!-- Font: Mona Sans (GitHub's variable font) -->
+    <link rel="stylesheet" href="https://github.githubassets.com/assets/mona-sans.css">
 
     <style>
         /* ===========================================
@@ -21,17 +21,43 @@ Reference architecture for generating slide presentations. Every presentation fo
            Change these to change the whole look
            =========================================== */
         :root {
-            /* Colors — from chosen style preset */
-            --bg-primary: #0a0f1c;
-            --bg-secondary: #111827;
-            --text-primary: #ffffff;
-            --text-secondary: #9ca3af;
-            --accent: #00ffcc;
-            --accent-glow: rgba(0, 255, 204, 0.3);
+            /* GitHub Primary Colors */
+            --green-1: #BFFFD1;
+            --green-2: #8CF2A9;
+            --green-3: #5FED83;
+            --green-4: #0FBF3E;
+            --green-5: #0E6836;
+            --green-6: #0A241B;
+
+            /* GitHub Neutrals */
+            --white: #FFFFFF;
+            --gray-1: #F2F5F3;
+            --gray-2: #E4EBE6;
+            --gray-3: #B6BFB8;
+            --gray-4: #909692;
+            --gray-5: #232925;
+            --gray-6: #101411;
+            --black: #000000;
+
+            /* GitHub Secondary Colors (Copilot) */
+            --purple-1: #C898FD;
+            --purple-2: #B870FF;
+            --purple-3: #8534F3;
+            --purple-4: #43179E;
+            --purple-5: #26115F;
+            --purple-6: #160048;
+
+            /* Semantic mappings */
+            --bg-primary: var(--black);
+            --bg-secondary: var(--gray-6);
+            --text-primary: var(--white);
+            --text-secondary: var(--gray-3);
+            --accent: var(--green-4);
+            --accent-glow: rgba(15, 191, 62, 0.3);
 
             /* Typography — authored at 1920×1080 stage size */
-            --font-display: 'Clash Display', sans-serif;
-            --font-body: 'Satoshi', sans-serif;
+            --font-display: 'Mona Sans', sans-serif;
+            --font-body: 'Mona Sans', sans-serif;
             --title-size: 112px;
             --subtitle-size: 34px;
             --body-size: 28px;
