@@ -2,7 +2,95 @@
 
 Curated visual styles for Frontend Slides. Each preset is inspired by real design references — no generic "AI slop" aesthetics. **Abstract shapes only — no illustrations.**
 
+**Default Font:** [Mona Sans](https://github.com/github/mona-sans) — GitHub's variable font. Use for all display and body text unless a preset specifies otherwise.
+
+```html
+<link rel="stylesheet" href="https://github.githubassets.com/assets/mona-sans.css">
+```
+
+**Default Colors:** GitHub Primary (Green) + Neutrals. See the GitHub Brand Palette below.
+
 **Viewport CSS:** For mandatory base styles, see [viewport-base.css](viewport-base.css). Include in every presentation.
+
+---
+
+## GitHub Brand Palette
+
+### Primary (Green)
+```css
+:root {
+    --green-1: #BFFFD1;
+    --green-2: #8CF2A9;
+    --green-3: #5FED83;
+    --green-4: #0FBF3E;
+    --green-5: #0E6836;
+    --green-6: #0A241B;
+}
+```
+
+### Neutrals
+```css
+:root {
+    --white: #FFFFFF;
+    --gray-1: #F2F5F3;
+    --gray-2: #E4EBE6;
+    --gray-3: #B6BFB8;
+    --gray-4: #909692;
+    --gray-5: #232925;
+    --gray-6: #101411;
+    --black: #000000;
+}
+```
+
+### Secondary — GitHub Copilot (Purple + Orange)
+```css
+:root {
+    --purple-1: #C898FD;
+    --purple-2: #B870FF;
+    --purple-3: #8534F3;
+    --purple-4: #43179E;
+    --purple-5: #26115F;
+    --purple-6: #160048;
+
+    --orange-1: #F4A876;
+    --orange-2: #F08A3A;
+    --orange-3: #FE4C25;
+    --orange-4: #C53211;
+    --orange-5: #801E0F;
+    --orange-6: #500A00;
+}
+```
+
+### Secondary — GitHub DevEx (Green + Pink)
+```css
+:root {
+    --pink-1: #FFC9F2;
+    --pink-2: #FF80D2;
+    --pink-3: #FF4AC0;
+    --pink-4: #CA2186;
+    --pink-5: #952866;
+    --pink-6: #30081F;
+}
+```
+
+### Secondary — GitHub Security (Blue + Lime)
+```css
+:root {
+    --blue-1: #9EECFF;
+    --blue-2: #3094FF;
+    --blue-3: #1A61FE;
+    --blue-4: #0527FC;
+    --blue-5: #212183;
+    --blue-6: #001C4D;
+
+    --lime-1: #DCFF96;
+    --lime-2: #D3FA37;
+    --lime-3: #D8BD0E;
+    --lime-4: #C08600;
+    --lime-5: #DA7210;
+    --lime-6: #703100;
+}
+```
 
 ---
 
@@ -302,6 +390,7 @@ Curated visual styles for Frontend Slides. Each preset is inspired by real desig
 
 | Preset | Display Font | Body Font | Source |
 |--------|--------------|-----------|--------|
+| **Default (GitHub)** | **Mona Sans** | **Mona Sans** | **GitHub** |
 | Bold Signal | Archivo Black | Space Grotesk | Google |
 | Electric Studio | Manrope | Manrope | Google |
 | Creative Voltage | Syne | Space Mono | Google |

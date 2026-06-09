@@ -17,12 +17,14 @@ Create zero-dependency, animation-rich HTML presentations that run entirely in t
 
 ## Design Aesthetics
 
+**Default Font & Colors:** Use [Mona Sans](https://github.githubassets.com/assets/mona-sans.css) (GitHub's variable font) as the default typeface for display and body text. Use the GitHub brand palette (green primary + neutrals) as the default color scheme. See `STYLE_PRESETS.md` for the full palette including secondary product colors (Copilot purple/orange, DevEx pink, Security blue/lime).
+
 You tend to converge toward generic, "on distribution" outputs. In frontend design, this creates what users call the "AI slop" aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.
 
 Focus on:
 
-- Typography: Choose fonts that are beautiful, unique, and interesting. Avoid generic fonts like Arial and Inter; opt instead for distinctive choices that elevate the frontend's aesthetics.
-- Color & Theme: Commit to a cohesive aesthetic. Use CSS variables for consistency. Dominant colors with sharp accents outperform timid, evenly-distributed palettes. Draw from IDE themes and cultural aesthetics for inspiration.
+- Typography: Default to Mona Sans. For alternative presets, choose fonts that are beautiful, unique, and interesting. Avoid generic fonts like Arial and Inter.
+- Color & Theme: Default to the GitHub brand palette. Use CSS variables for consistency. Dominant colors with sharp accents outperform timid, evenly-distributed palettes.
 - Motion: Use animations for effects and micro-interactions. Prioritize CSS-only solutions for HTML. Use Motion library for React when available. Focus on high-impact moments: one well-orchestrated page load with staggered reveals (animation-delay) creates more delight than scattered micro-interactions.
 - Backgrounds: Create atmosphere and depth rather than defaulting to solid colors. Layer CSS gradients, use geometric patterns, or add contextual effects that match the overall aesthetic.
 
